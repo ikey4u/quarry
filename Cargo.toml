@@ -1,0 +1,31 @@
+[package]
+name = "quarry"
+version = "0.1.0"
+edition = "2021"
+description = "Manifest-driven source dependencies with git-format patches"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+
+[[bin]]
+name = "quarry"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+flate2 = "1"
+git2 = "0.19"
+hex = "0.4"
+serde = { version = "1", features = ["derive"] }
+sha2 = "0.10"
+tar = "0.4"
+tempfile = "3"
+toml = "0.8"
+ureq = "2"
+walkdir = "2"
+zip = "2"
+
+[dev-dependencies]
+git2 = "0.19"
+tar = "0.4"
+tempfile = "3"

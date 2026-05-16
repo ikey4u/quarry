@@ -1,0 +1,4 @@
+[project]
+name = "quarry"
+quarry-dir = ".quarry"
+patches-dir = "patches"
